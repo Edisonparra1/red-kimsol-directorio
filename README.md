@@ -12,6 +12,8 @@ Esta carpeta se publica como **repositorio público separado** en GitHub Pages. 
 
 La dirección final tendrá la forma `https://usuario.github.io/nombre-del-repositorio/`. Si el PC está apagado, los visitantes verán la última versión sincronizada.
 
+Hasta configurar Supabase, la página muestra `datos.json`, una copia estática de los campos públicos preparada al publicar el repositorio. Esa copia no se actualiza sola; cuando se configure Supabase, la web consultará la base en línea.
+
 ## Autorizar a quien aprueba
 
 1. En Supabase → **Authentication → URL Configuration**, añade `https://usuario.github.io/nombre-del-repositorio/revisar.html` a las URL de redirección permitidas.

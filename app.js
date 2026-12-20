@@ -65,7 +65,17 @@
   const cargar = async () => {
     const base = (config.supabaseUrl || "").replace(/\/$/, "");
     if (!/^https:\/\//.test(base) || !config.publishableKey) {
-      estado.textContent = "Configura publico/config.js para conectar el directorio.";
+      try {
+        const response = await fetch("datos.json");
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        entidades = await response.json();
+        opciones(pais, entidades.map(e => e.pais));
+        opciones(tipo, entidades.map(e => e.tipo));
+        estado.textContent = "Vista pública con la última copia disponible.";
+        render();
+      } catch {
+        estado.textContent = "El directorio todavía no tiene datos publicados.";
+      }
       return;
     }
     try {
