@@ -1,0 +1,39 @@
+:root{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#18352a;background:#f1f4ef}
+*{box-sizing:border-box}
+body{margin:0}
+header{background:#21563d;color:white;padding:3rem 0}
+.shell{width:min(1100px,calc(100% - 2rem));margin:auto}
+.eyebrow{text-transform:uppercase;letter-spacing:.13em;font-size:.8rem;font-weight:700}
+h1{font-size:clamp(2rem,6vw,3.5rem);line-height:1.1;margin:.4rem 0 1rem}
+header p:last-child{max-width:65ch;line-height:1.5;color:#e2f1e7}
+.filters{display:grid;grid-template-columns:2fr 1fr 1fr;gap:1rem;margin:2rem 0 1rem}
+label{display:flex;flex-direction:column;gap:.35rem;font-size:.9rem;font-weight:650}
+input,select{font:inherit;padding:.7rem .8rem;border:1px solid #a8b9ac;border-radius:.5rem;background:white;color:#18352a;width:100%}
+input:focus,select:focus,a:focus-visible{outline:3px solid #c88545;outline-offset:2px}
+.summary{display:flex;justify-content:space-between;gap:1rem;color:#476454}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem;margin:1rem 0 3rem}
+article{background:white;border:1px solid #d8e2d7;border-radius:.8rem;padding:1.2rem;box-shadow:0 2px 10px #1738280b}
+article h2{font-size:1.2rem;line-height:1.25;margin:0 0 .7rem}
+.meta{color:#476454;font-size:.92rem;margin:.3rem 0}
+.tags{margin:.8rem 0;line-height:1.5}
+.links{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1rem}
+a{color:#185d40;text-underline-offset:3px}
+footer{border-top:1px solid #d8e2d7;padding:1.5rem 0;color:#476454;font-size:.85rem}
+.admin-link{display:inline-block;color:white;margin-top:.5rem;text-underline-offset:3px}
+.access{background:white;border:1px solid #d8e2d7;border-radius:.8rem;padding:1.5rem;margin:2rem 0;max-width:600px}
+.access form{display:flex;gap:1rem;align-items:end;flex-wrap:wrap}
+.access form label{flex:1;min-width:220px}
+button{border:0;border-radius:.5rem;background:#21563d;color:white;padding:.7rem 1rem;font:inherit;font-weight:650;cursor:pointer}
+button:hover{background:#17412e}
+button:disabled{opacity:.55;cursor:wait}
+button.secondary{background:#e1e9e1;color:#18352a}
+button.warning{background:#975c26}
+button.danger{background:#a13939}
+.review-toolbar{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-top:1.5rem}
+.duplicate{background:#fff1dc;border-left:4px solid #b27232;padding:.7rem;margin:.7rem 0;font-size:.9rem}
+.duplicate p{margin:.3rem 0}
+.actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.candidate-meta{font-size:.85rem;color:#476454}
+.note{font-size:.85rem;color:#476454}
+[hidden]{display:none!important}
+@media(max-width:650px){.filters{grid-template-columns:1fr}.summary{display:block}header{padding:2rem 0}}
