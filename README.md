@@ -1,7 +1,7 @@
-# Red Kimsol: sitio público
+# Red Kimsol: acceso público
 
-La página actual de GitHub Pages muestra una copia estática del directorio. No ejecuta NiceGUI ni permite cambios en la base de datos local.
+GitHub Pages redirige a la [plataforma completa](https://red-kimsol-plataforma.onrender.com/), alojada en Render. La aplicación NiceGUI usa PostgreSQL de Supabase y conserva el inicio de sesión y los permisos de la plataforma original. Las aprobaciones se guardan en la misma base que consulta la aplicación local.
 
-El acceso temporal mediante Cloudflare se retiró. La siguiente implementación usará Supabase como PostgreSQL compartido y un servicio de alojamiento para la aplicación Python. Los procesos de búsqueda, IA y tareas programadas seguirán en el computador local.
+Las búsquedas, la IA, el correo y las tareas programadas se ejecutan en el PC local mediante una cola de trabajos en PostgreSQL. El PC debe estar encendido para procesar trabajos enviados desde la web.
 
-La página completa no está publicada todavía. Para hacerlo se necesitan un proyecto de Supabase, un servicio web para NiceGUI y la migración de los datos existentes.
+`directorio.html` y `revisar-anterior.html` conservan las páginas estáticas anteriores como referencia; sus datos son una copia y pueden estar desactualizados.
