@@ -1,9 +1,7 @@
-# Acceso público a Red Kimsol
+# Red Kimsol: sitio público
 
-GitHub Pages abre la aplicación NiceGUI completa mediante un túnel Cloudflare. Todas las pestañas, consultas y aprobaciones usan la aplicación y PostgreSQL locales. Para realizar cambios hay que iniciar sesión con una cuenta de la plataforma.
+La página actual de GitHub Pages muestra una copia estática del directorio. No ejecuta NiceGUI ni permite cambios en la base de datos local.
 
-Dirección de entrada: <https://edisonparra1.github.io/red-kimsol-directorio/>.
+El acceso temporal mediante Cloudflare se retiró. La siguiente implementación usará Supabase como PostgreSQL compartido y un servicio de alojamiento para la aplicación Python. Los procesos de búsqueda, IA y tareas programadas seguirán en el computador local.
 
-El túnel rápido `trycloudflare.com` cambia de dirección al reiniciarse. En ese caso hay que actualizar el enlace en `index.html` y publicarlo de nuevo. El acceso deja de funcionar si el computador, Docker o el túnel se apagan.
-
-La copia antigua del directorio (`datos.json`) y la prueba de Supabase (`revisar.html`) quedan como archivos históricos. La entrada principal abre la aplicación completa y no depende de Supabase.
+La página completa no está publicada todavía. Para hacerlo se necesitan un proyecto de Supabase, un servicio web para NiceGUI y la migración de los datos existentes.
